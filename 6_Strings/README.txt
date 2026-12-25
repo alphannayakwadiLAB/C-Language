@@ -1,0 +1,2 @@
+Strings and its types
+
